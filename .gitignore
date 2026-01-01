@@ -1,0 +1,12 @@
+# Ignore sensitive config files
+config.php
+.env
+
+# Ignore vendor folder (if using Composer)
+vendor/
+
+# Ignore other common files/folders
+node_modules/
+.DS_Store
+*.log
+*.env.*
